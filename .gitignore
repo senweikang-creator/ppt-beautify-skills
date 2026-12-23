@@ -1,0 +1,22 @@
+# Keep private project materials local
+input/
+work/
+outputs/
+*.ppt
+*.pptx
+*.pptm
+*.pdf
+*.mp4
+*.mov
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

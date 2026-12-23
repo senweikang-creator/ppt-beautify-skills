@@ -1,0 +1,6 @@
+interface:
+  display_name: "PPT美化流程一监工"
+  short_description: "逐页监督PPT提示词与imagegen生图，支持断点续接和整套交付检查"
+  default_prompt: "使用 $ppt-beautify-flow1-supervisor 监督这份PPT逐页美化：每页先编写提示词，再用imagegen生成完整参考图，直到指定页面全部完成。"
+policy:
+  allow_implicit_invocation: true

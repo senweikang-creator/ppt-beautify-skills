@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT美化流程二执行者"
+  short_description: "接收监工或用户的提示词和参考图，用原稿素材还原可编辑幻灯片并逐页验收合并"
+  default_prompt: "请用 $ppt-beautify-stage2 接收原稿、参考图和制作要求，按指定范围还原可编辑 PPTX，实际渲染核对，整套任务完成后合并交付。"

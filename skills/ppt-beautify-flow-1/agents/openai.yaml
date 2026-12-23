@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT美化流程一执行者"
+  short_description: "逐页读取原稿、编写美化提示词，用 ImageGen 生成统一风格的整页参考图"
+  default_prompt: "请用 $ppt-beautify-flow-1 美化这份 PPT，保持原顺序和事实，先读原稿并写第1页完整提示词，等我确认后再用 ImageGen 生图。"

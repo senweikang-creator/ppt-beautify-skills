@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT美化流程二监工"
+  short_description: "逐页发送美化图与还原提示词，验收可编辑PPT和视频交互，最终合并整套交付"
+  default_prompt: "使用 $ppt-beautify-stage2-supervisor，依据原PPT和流程一效果图监督流程二逐页还原、检查与返工，最后合并为一个完整可编辑PPT。"
